@@ -1,0 +1,10 @@
+﻿C:\Users\AISW0\AppData\Local\Programs\Python\Python310\python.exe :   File "<string>", line 25
+At line:1 char:18
++ ... :\한국주식_분석"; C:\Users\AISW0\AppData\Local\Programs\Python\Python310\py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "<string>", line 25:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    print(f'  ����: {p[" title\]}')
+                                ^
+SyntaxError: f-string expression part cannot include a backslash

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(pip install fake-useragent 2>&1)",
+      "PowerShell(tail -3)",
+      "PowerShell(pip install fake-useragent)",
+      "PowerShell(if \\($LASTEXITCODE -eq 0\\) { \"OK\" } else { \"FAILED\" })",
+      "Bash(C:/Users/AISW0/AppData/Local/Programs/Python/Python310/python.exe check_encoding.py)",
+      "PowerShell(Start-Sleep -Seconds 5; try { $r = Invoke-WebRequest -Uri \"http://localhost:8501\" -TimeoutSec 5 -UseBasicParsing; \"HTTP $\\($r.StatusCode\\)\" } catch { \"Not ready yet: $_\" })",
+      "PowerShell(Start-Sleep -Seconds 8; try { $r = Invoke-WebRequest -Uri \"http://localhost:8501\" -TimeoutSec 8 -UseBasicParsing; \"HTTP $\\($r.StatusCode\\)\" } catch { \"Not ready: $_\" })",
+      "PowerShell(Get-Process -Name \"python\" -ErrorAction SilentlyContinue)",
+      "PowerShell(netstat -ano)",
+      "PowerShell(Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c d:\\\\�ѱ��ֽ�_�м�\\\\start_dashboard.bat\" -WindowStyle Normal -PassThru)"
+    ]
+  }
+}

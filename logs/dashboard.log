@@ -1,0 +1,10 @@
+2026-05-16 23:35:27.568 Uvicorn server started on 0.0.0.0:8501
+C:\Users\AISW0\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.3)/charset_normalizer (3.4.1) doesn't match a supported version!
+  warnings.warn(
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.50.181:8501
+  External URL: http://114.70.115.23:8501
+

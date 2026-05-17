@@ -1,0 +1,78 @@
+2026-05-16 17:35:33,477 [INFO] main: 데이터베이스 준비 완료
+2026-05-16 17:35:33,477 [INFO] main: 크롤링 시작 — 플랫폼: naver, dcinside, clien
+2026-05-16 17:35:33,492 [INFO] main: 시작 시각: 2026-05-16 17:35:33
+2026-05-16 17:35:33,492 [INFO] main: 종목 목록 준비 중 (major)…
+2026-05-16 17:35:33,492 [INFO] main: 대상 종목: 60개
+2026-05-16 17:35:33,510 [INFO] NaverFinanceCrawler: 네이버 [005930 삼성전자] 크롤링 시작
+2026-05-16 17:35:41,305 [INFO] NaverFinanceCrawler: 네이버 [000660 SK하이닉스] 크롤링 시작
+2026-05-16 17:35:49,910 [INFO] NaverFinanceCrawler: 네이버 [373220 LG에너지솔루션] 크롤링 시작
+2026-05-16 17:35:59,181 [INFO] NaverFinanceCrawler: 네이버 [207940 삼성바이오로직스] 크롤링 시작
+2026-05-16 17:36:08,279 [INFO] NaverFinanceCrawler: 네이버 [005380 현대차] 크롤링 시작
+2026-05-16 17:36:17,416 [INFO] NaverFinanceCrawler: 네이버 [000270 기아] 크롤링 시작
+2026-05-16 17:36:26,451 [INFO] NaverFinanceCrawler: 네이버 [068270 셀트리온] 크롤링 시작
+2026-05-16 17:36:35,567 [INFO] NaverFinanceCrawler: 네이버 [035420 NAVER] 크롤링 시작
+2026-05-16 17:36:44,563 [INFO] NaverFinanceCrawler: 네이버 [035720 카카오] 크롤링 시작
+2026-05-16 17:36:53,340 [INFO] NaverFinanceCrawler: 네이버 [051910 LG화학] 크롤링 시작
+2026-05-16 17:37:02,575 [INFO] NaverFinanceCrawler: 네이버 [006400 삼성SDI] 크롤링 시작
+2026-05-16 17:37:11,968 [INFO] NaverFinanceCrawler: 네이버 [005490 POSCO홀딩스] 크롤링 시작
+2026-05-16 17:37:21,007 [INFO] NaverFinanceCrawler: 네이버 [066570 LG전자] 크롤링 시작
+2026-05-16 17:37:29,759 [INFO] NaverFinanceCrawler: 네이버 [055550 신한지주] 크롤링 시작
+2026-05-16 17:37:38,812 [INFO] NaverFinanceCrawler: 네이버 [105560 KB금융] 크롤링 시작
+2026-05-16 17:37:47,968 [INFO] NaverFinanceCrawler: 네이버 [086790 하나금융지주] 크롤링 시작
+2026-05-16 17:37:56,947 [INFO] NaverFinanceCrawler: 네이버 [316140 우리금융지주] 크롤링 시작
+2026-05-16 17:38:05,508 [INFO] NaverFinanceCrawler: 네이버 [096770 SK이노베이션] 크롤링 시작
+2026-05-16 17:38:14,251 [INFO] NaverFinanceCrawler: 네이버 [034730 SK] 크롤링 시작
+2026-05-16 17:38:22,886 [INFO] NaverFinanceCrawler: 네이버 [017670 SK텔레콤] 크롤링 시작
+2026-05-16 17:38:31,967 [INFO] NaverFinanceCrawler: 네이버 [030200 KT] 크롤링 시작
+2026-05-16 17:38:41,264 [INFO] NaverFinanceCrawler: 네이버 [032830 삼성생명] 크롤링 시작
+2026-05-16 17:38:50,495 [INFO] NaverFinanceCrawler: 네이버 [018260 삼성에스디에스] 크롤링 시작
+2026-05-16 17:38:59,188 [INFO] NaverFinanceCrawler: 네이버 [028260 삼성물산] 크롤링 시작
+2026-05-16 17:39:07,828 [INFO] NaverFinanceCrawler: 네이버 [003670 포스코퓨처엠] 크롤링 시작
+2026-05-16 17:39:16,814 [INFO] NaverFinanceCrawler: 네이버 [352820 하이브] 크롤링 시작
+2026-05-16 17:39:25,462 [INFO] NaverFinanceCrawler: 네이버 [041510 에스엠] 크롤링 시작
+2026-05-16 17:39:34,556 [INFO] NaverFinanceCrawler: 네이버 [003550 LG] 크롤링 시작
+2026-05-16 17:39:43,754 [INFO] NaverFinanceCrawler: 네이버 [015760 한국전력] 크롤링 시작
+2026-05-16 17:39:53,119 [INFO] NaverFinanceCrawler: 네이버 [033780 KT&G] 크롤링 시작
+2026-05-16 17:40:02,235 [INFO] NaverFinanceCrawler: 네이버 [012330 현대모비스] 크롤링 시작
+2026-05-16 17:40:11,237 [INFO] NaverFinanceCrawler: 네이버 [009150 삼성전기] 크롤링 시작
+2026-05-16 17:40:19,598 [INFO] NaverFinanceCrawler: 네이버 [011200 HMM] 크롤링 시작
+2026-05-16 17:40:28,730 [INFO] NaverFinanceCrawler: 네이버 [047050 포스코인터내셔널] 크롤링 시작
+2026-05-16 17:40:37,544 [INFO] NaverFinanceCrawler: 네이버 [000810 삼성화재] 크롤링 시작
+2026-05-16 17:40:46,477 [INFO] NaverFinanceCrawler: 네이버 [032640 LG유플러스] 크롤링 시작
+2026-05-16 17:40:55,407 [INFO] NaverFinanceCrawler: 네이버 [024110 기업은행] 크롤링 시작
+2026-05-16 17:41:04,536 [INFO] NaverFinanceCrawler: 네이버 [138040 메리츠금융지주] 크롤링 시작
+2026-05-16 17:41:13,933 [INFO] NaverFinanceCrawler: 네이버 [180640 한화에어로스페이스] 크롤링 시작
+2026-05-16 17:41:22,577 [INFO] NaverFinanceCrawler: 네이버 [000720 현대건설] 크롤링 시작
+2026-05-16 17:41:31,256 [INFO] NaverFinanceCrawler: 네이버 [247540 에코프로비엠] 크롤링 시작
+2026-05-16 17:41:40,281 [INFO] NaverFinanceCrawler: 네이버 [086520 에코프로] 크롤링 시작
+2026-05-16 17:41:49,031 [INFO] NaverFinanceCrawler: 네이버 [028300 HLB] 크롤링 시작
+2026-05-16 17:41:57,828 [INFO] NaverFinanceCrawler: 네이버 [196170 알테오젠] 크롤링 시작
+2026-05-16 17:42:06,972 [INFO] NaverFinanceCrawler: 네이버 [214150 클래시스] 크롤링 시작
+2026-05-16 17:42:16,154 [INFO] NaverFinanceCrawler: 네이버 [091990 셀트리온헬스케어] 크롤링 시작
+2026-05-16 17:42:25,319 [INFO] NaverFinanceCrawler: 네이버 [145020 휴젤] 크롤링 시작
+2026-05-16 17:42:34,198 [INFO] NaverFinanceCrawler: 네이버 [263750 펄어비스] 크롤링 시작
+2026-05-16 17:42:42,617 [INFO] NaverFinanceCrawler: 네이버 [112040 위메이드] 크롤링 시작
+2026-05-16 17:42:51,797 [INFO] NaverFinanceCrawler: 네이버 [036570 엔씨소프트] 크롤링 시작
+2026-05-16 17:43:00,589 [INFO] NaverFinanceCrawler: 네이버 [251270 넷마블] 크롤링 시작
+2026-05-16 17:43:09,488 [INFO] NaverFinanceCrawler: 네이버 [293490 카카오게임즈] 크롤링 시작
+2026-05-16 17:43:18,646 [INFO] NaverFinanceCrawler: 네이버 [035900 JYP Ent.] 크롤링 시작
+2026-05-16 17:43:27,787 [INFO] NaverFinanceCrawler: 네이버 [122870 와이지엔터테인먼트] 크롤링 시작
+2026-05-16 17:43:36,829 [INFO] NaverFinanceCrawler: 네이버 [095660 네오위즈] 크롤링 시작
+2026-05-16 17:43:45,894 [INFO] NaverFinanceCrawler: 네이버 [357780 솔브레인] 크롤링 시작
+2026-05-16 17:43:54,923 [INFO] NaverFinanceCrawler: 네이버 [066970 엘앤에프] 크롤링 시작
+2026-05-16 17:44:03,999 [INFO] NaverFinanceCrawler: 네이버 [382800 엑스플러스] 크롤링 시작
+2026-05-16 17:44:13,397 [INFO] NaverFinanceCrawler: 네이버 [241560 두산밥캣] 크롤링 시작
+2026-05-16 17:44:22,493 [INFO] NaverFinanceCrawler: 네이버 [000240 한국앤컴퍼니] 크롤링 시작
+2026-05-16 17:44:31,863 [INFO] main: 네이버 완료 — 저장: 5899건
+2026-05-16 17:44:31,864 [INFO] DCInsideCrawler: DCInside [stock] 크롤링 시작
+2026-05-16 17:44:38,185 [INFO] DCInsideCrawler: DCInside [stockus] 크롤링 시작
+2026-05-16 17:44:46,228 [INFO] DCInsideCrawler: DCInside [kospi] 크롤링 시작
+2026-05-16 17:44:53,606 [INFO] DCInsideCrawler: DCInside [etf] 크롤링 시작
+2026-05-16 17:45:00,982 [INFO] DCInsideCrawler: DCInside [bitcoin] 크롤링 시작
+2026-05-16 17:45:02,411 [INFO] DCInsideCrawler: [bitcoin] page 1: 포스트 없음, 중단
+2026-05-16 17:45:02,413 [INFO] main: DCInside 완료 — 저장: 889건
+2026-05-16 17:45:02,414 [INFO] ClienCrawler: 클리앙 [invest] 크롤링 시작
+2026-05-16 17:45:02,487 [WARNING] ClienCrawler: GET 실패 [https://www.clien.net/service/board/invest]: 404 Client Error:  for url: https://www.clien.net/service/board/invest?po=0&od=T31&category=0
+2026-05-16 17:45:02,488 [ERROR] ClienCrawler: page 0 오류: 404 Client Error:  for url: https://www.clien.net/service/board/invest?po=0&od=T31&category=0
+2026-05-16 17:45:02,489 [INFO] main: 클리앙 완료 — 저장: 0건
+2026-05-16 17:45:02,490 [INFO] main: 종료 시각: 2026-05-16 17:45:02
